@@ -3,3 +3,4 @@
 - 2026-01-30: Flagged a duplicate sentence in the docs for a future tidy-up.
 - 2026-01-31: Thought about simplifying a helper or two; nothing urgent, just noted it down.
 - 2026-02-03: Spent a few minutes outlining a clearer quick-start example.
+- 2026-02-04: Checked the notes against the current state of the repo.
