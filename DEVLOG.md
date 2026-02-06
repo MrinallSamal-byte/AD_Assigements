@@ -4,3 +4,4 @@
 - 2026-01-31: Thought about simplifying a helper or two; nothing urgent, just noted it down.
 - 2026-02-03: Spent a few minutes outlining a clearer quick-start example.
 - 2026-02-04: Checked the notes against the current state of the repo.
+- 2026-02-06: Short tidy-up of my personal notes for this repo.
