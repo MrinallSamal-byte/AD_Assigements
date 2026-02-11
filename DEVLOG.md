@@ -6,3 +6,4 @@
 - 2026-02-04: Checked the notes against the current state of the repo.
 - 2026-02-06: Short tidy-up of my personal notes for this repo.
 - 2026-02-09: Light docs review: the wording in the intro could be tightened a little.
+- 2026-02-11: Summarised what is in this repo for my own future reference.
