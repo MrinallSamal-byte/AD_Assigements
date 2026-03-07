@@ -8,3 +8,4 @@
 - 2026-02-09: Light docs review: the wording in the intro could be tightened a little.
 - 2026-02-11: Summarised what is in this repo for my own future reference.
 - 2026-02-18: Kept the notes tight today; nothing major to report.
+- 2026-03-07: Took a moment to plan the next small improvement instead of rushing in.
