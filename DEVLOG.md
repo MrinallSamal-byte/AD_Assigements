@@ -10,3 +10,4 @@
 - 2026-02-18: Kept the notes tight today; nothing major to report.
 - 2026-03-07: Took a moment to plan the next small improvement instead of rushing in.
 - 2026-03-18: Listed a few minor wording fixes for the docs and left them queued.
+- 2026-03-20: Skimmed the project layout after a short break and listed the next small tasks.
