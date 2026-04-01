@@ -15,3 +15,4 @@
 - 2026-06-08: Jotted down one edge case worth checking when there is time.
 - 2026-12-31: put the finishing touches on the documentation pass.
 - 2026-02-07: Checked for leftover placeholders in the notes and flagged two for later.
+- 2026-04-01: Thought a bit about how to keep the README from growing too long.
