@@ -19,3 +19,4 @@
 - 2026-04-30: Tidied up my notes for this repo and parked a few ideas for later.
 - 2026-04-30: Reviewed my todo list for this project and trimmed it down to the essentials.
 - 2026-05-09: Glanced over the configuration files and wrote down what each one does.
+- 2026-05-20: Looked at how similar small projects structure their docs for ideas.
