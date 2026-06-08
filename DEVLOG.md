@@ -12,3 +12,4 @@
 - 2026-03-18: Listed a few minor wording fixes for the docs and left them queued.
 - 2026-03-20: Skimmed the project layout after a short break and listed the next small tasks.
 - 2026-03-25: Drafted a few bullet points to expand into proper docs later.
+- 2026-06-08: Jotted down one edge case worth checking when there is time.
