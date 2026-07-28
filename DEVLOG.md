@@ -21,3 +21,4 @@
 - 2026-05-09: Glanced over the configuration files and wrote down what each one does.
 - 2026-05-20: Looked at how similar small projects structure their docs for ideas.
 - 2026-06-18: Re-read the last few commits to pick up the thread before the next change.
+- 2026-07-28: Small progress note: narrowed the next change down to a single file.
