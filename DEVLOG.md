@@ -25,3 +25,4 @@
 - 2026-08-12: Read through the setup section once more and noted one sentence to simplify.
 - 2026-08-19: Quick check of the local environment; dependencies were already in place.
 - 2026-09-07: Looked at the file structure again and wrote down a simpler way to describe it.
+- 2026-10-05: Scanned the README for stale links and flagged anything worth revisiting.
